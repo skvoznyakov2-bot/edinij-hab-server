@@ -1,0 +1,11 @@
+{
+  "name": "edinij-hab-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^12.0.0",
+    "node-schedule": "^2.1.1",
+    "cors": "^2.8.5"
+  }
+}
